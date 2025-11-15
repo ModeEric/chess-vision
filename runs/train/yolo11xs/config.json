@@ -1,0 +1,13 @@
+{
+  "num_classes": 12,
+  "alpha": 0.5,
+  "img_size": 512,
+  "data_root": "positions_out",
+  "batch_size": 16,
+  "num_workers": 4,
+  "epochs": 100,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "output_dir": "runs/train",
+  "name": "yolo11xs"
+}

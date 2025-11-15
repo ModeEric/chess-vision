@@ -1,0 +1,1232 @@
+======================================================================
+YOLO11 Model Architecture Inspector
+======================================================================
+
+📂 Loading model: yolo11n.pt
+
+📊 Model Information:
+   Total parameters: 2,624,080
+   Trainable parameters: 0
+   Model size: 10.01 MB (float32)
+
+🏗️  Model Structure:
+DetectionModel(
+  (model): Sequential(
+    (0): Conv(
+      (conv): Conv2d(3, 16, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(16, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+      (act): SiLU(inplace=True)
+    )
+    (1): Conv(
+      (conv): Conv2d(16, 32, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+      (act): SiLU(inplace=True)
+    )
+    (2): C3k2(
+      (cv1): Conv(
+        (conv): Conv2d(32, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(48, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): ModuleList(
+        (0): Bottleneck(
+          (cv1): Conv(
+            (conv): Conv2d(16, 8, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(8, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv2): Conv(
+            (conv): Conv2d(8, 16, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(16, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+        )
+      )
+    )
+    (3): Conv(
+      (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+      (act): SiLU(inplace=True)
+    )
+    (4): C3k2(
+      (cv1): Conv(
+        (conv): Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(96, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): ModuleList(
+        (0): Bottleneck(
+          (cv1): Conv(
+            (conv): Conv2d(32, 16, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(16, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv2): Conv(
+            (conv): Conv2d(16, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+        )
+      )
+    )
+    (5): Conv(
+      (conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+      (act): SiLU(inplace=True)
+    )
+    (6): C3k2(
+      (cv1): Conv(
+        (conv): Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(192, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): ModuleList(
+        (0): C3k(
+          (cv1): Conv(
+            (conv): Conv2d(64, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv2): Conv(
+            (conv): Conv2d(64, 32, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv3): Conv(
+            (conv): Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (m): Sequential(
+            (0): Bottleneck(
+              (cv1): Conv(
+                (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+              (cv2): Conv(
+                (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+            )
+            (1): Bottleneck(
+              (cv1): Conv(
+                (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+              (cv2): Conv(
+                (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+            )
+          )
+        )
+      )
+    )
+    (7): Conv(
+      (conv): Conv2d(128, 256, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+      (act): SiLU(inplace=True)
+    )
+    (8): C3k2(
+      (cv1): Conv(
+        (conv): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(384, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): ModuleList(
+        (0): C3k(
+          (cv1): Conv(
+            (conv): Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv2): Conv(
+            (conv): Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv3): Conv(
+            (conv): Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (m): Sequential(
+            (0): Bottleneck(
+              (cv1): Conv(
+                (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+              (cv2): Conv(
+                (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+            )
+            (1): Bottleneck(
+              (cv1): Conv(
+                (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+              (cv2): Conv(
+                (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+            )
+          )
+        )
+      )
+    )
+    (9): SPPF(
+      (cv1): Conv(
+        (conv): Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(512, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): MaxPool2d(kernel_size=5, stride=1, padding=2, dilation=1, ceil_mode=False)
+    )
+    (10): C2PSA(
+      (cv1): Conv(
+        (conv): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): Sequential(
+        (0): PSABlock(
+          (attn): Attention(
+            (qkv): Conv(
+              (conv): Conv2d(128, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): Identity()
+            )
+            (proj): Conv(
+              (conv): Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): Identity()
+            )
+            (pe): Conv(
+              (conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=128, bias=False)
+              (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): Identity()
+            )
+          )
+          (ffn): Sequential(
+            (0): Conv(
+              (conv): Conv2d(128, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+            (1): Conv(
+              (conv): Conv2d(256, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): Identity()
+            )
+          )
+        )
+      )
+    )
+    (11): Upsample(scale_factor=2.0, mode='nearest')
+    (12): Concat()
+    (13): C3k2(
+      (cv1): Conv(
+        (conv): Conv2d(384, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(192, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): ModuleList(
+        (0): Bottleneck(
+          (cv1): Conv(
+            (conv): Conv2d(64, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv2): Conv(
+            (conv): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+        )
+      )
+    )
+    (14): Upsample(scale_factor=2.0, mode='nearest')
+    (15): Concat()
+    (16): C3k2(
+      (cv1): Conv(
+        (conv): Conv2d(256, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(96, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): ModuleList(
+        (0): Bottleneck(
+          (cv1): Conv(
+            (conv): Conv2d(32, 16, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(16, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv2): Conv(
+            (conv): Conv2d(16, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+        )
+      )
+    )
+    (17): Conv(
+      (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+      (act): SiLU(inplace=True)
+    )
+    (18): Concat()
+    (19): C3k2(
+      (cv1): Conv(
+        (conv): Conv2d(192, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(192, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): ModuleList(
+        (0): Bottleneck(
+          (cv1): Conv(
+            (conv): Conv2d(64, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(32, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv2): Conv(
+            (conv): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+        )
+      )
+    )
+    (20): Conv(
+      (conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(2, 2), padding=(1, 1), bias=False)
+      (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+      (act): SiLU(inplace=True)
+    )
+    (21): Concat()
+    (22): C3k2(
+      (cv1): Conv(
+        (conv): Conv2d(384, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (cv2): Conv(
+        (conv): Conv2d(384, 256, kernel_size=(1, 1), stride=(1, 1), bias=False)
+        (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+        (act): SiLU(inplace=True)
+      )
+      (m): ModuleList(
+        (0): C3k(
+          (cv1): Conv(
+            (conv): Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv2): Conv(
+            (conv): Conv2d(128, 64, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (cv3): Conv(
+            (conv): Conv2d(128, 128, kernel_size=(1, 1), stride=(1, 1), bias=False)
+            (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (m): Sequential(
+            (0): Bottleneck(
+              (cv1): Conv(
+                (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+              (cv2): Conv(
+                (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+            )
+            (1): Bottleneck(
+              (cv1): Conv(
+                (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+              (cv2): Conv(
+                (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+                (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+                (act): SiLU(inplace=True)
+              )
+            )
+          )
+        )
+      )
+    )
+    (23): Detect(
+      (cv2): ModuleList(
+        (0): Sequential(
+          (0): Conv(
+            (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (1): Conv(
+            (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (2): Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (1): Sequential(
+          (0): Conv(
+            (conv): Conv2d(128, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (1): Conv(
+            (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (2): Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (2): Sequential(
+          (0): Conv(
+            (conv): Conv2d(256, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (1): Conv(
+            (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False)
+            (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+            (act): SiLU(inplace=True)
+          )
+          (2): Conv2d(64, 64, kernel_size=(1, 1), stride=(1, 1))
+        )
+      )
+      (cv3): ModuleList(
+        (0): Sequential(
+          (0): Sequential(
+            (0): DWConv(
+              (conv): Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=64, bias=False)
+              (bn): BatchNorm2d(64, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+            (1): Conv(
+              (conv): Conv2d(64, 80, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+          )
+          (1): Sequential(
+            (0): DWConv(
+              (conv): Conv2d(80, 80, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=80, bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+            (1): Conv(
+              (conv): Conv2d(80, 80, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+          )
+          (2): Conv2d(80, 80, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (1): Sequential(
+          (0): Sequential(
+            (0): DWConv(
+              (conv): Conv2d(128, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=128, bias=False)
+              (bn): BatchNorm2d(128, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+            (1): Conv(
+              (conv): Conv2d(128, 80, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+          )
+          (1): Sequential(
+            (0): DWConv(
+              (conv): Conv2d(80, 80, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=80, bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+            (1): Conv(
+              (conv): Conv2d(80, 80, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+          )
+          (2): Conv2d(80, 80, kernel_size=(1, 1), stride=(1, 1))
+        )
+        (2): Sequential(
+          (0): Sequential(
+            (0): DWConv(
+              (conv): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=256, bias=False)
+              (bn): BatchNorm2d(256, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+            (1): Conv(
+              (conv): Conv2d(256, 80, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+          )
+          (1): Sequential(
+            (0): DWConv(
+              (conv): Conv2d(80, 80, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), groups=80, bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+            (1): Conv(
+              (conv): Conv2d(80, 80, kernel_size=(1, 1), stride=(1, 1), bias=False)
+              (bn): BatchNorm2d(80, eps=0.001, momentum=0.03, affine=True, track_running_stats=True)
+              (act): SiLU(inplace=True)
+            )
+          )
+          (2): Conv2d(80, 80, kernel_size=(1, 1), stride=(1, 1))
+        )
+      )
+      (dfl): DFL(
+        (conv): Conv2d(16, 1, kernel_size=(1, 1), stride=(1, 1), bias=False)
+      )
+    )
+  )
+)
+
+🔍 Detailed Layer Analysis:
+======================================================================
+├─ model (Sequential)
+│  └─ Parameters: 2,624,080 (0 trainable)
+  ├─ model.0 (Conv)
+  │  └─ Parameters: 464 (0 trainable)
+    ├─ model.0.conv (Conv2d)
+    │  └─ Parameters: 432 (0 trainable)
+    │  └─ Weight shape: (16, 3, 3, 3)
+    │  └─ 3 → 16 channels, kernel=(3, 3), stride=(2, 2)
+    ├─ model.0.bn (BatchNorm2d)
+    │  └─ Parameters: 32 (0 trainable)
+    ├─ model.0.act (SiLU)
+    │  └─ Parameters: 0 (0 trainable)
+  ├─ model.1 (Conv)
+  │  └─ Parameters: 4,672 (0 trainable)
+    ├─ model.1.conv (Conv2d)
+    │  └─ Parameters: 4,608 (0 trainable)
+    │  └─ Weight shape: (32, 16, 3, 3)
+    │  └─ 16 → 32 channels, kernel=(3, 3), stride=(2, 2)
+    ├─ model.1.bn (BatchNorm2d)
+    │  └─ Parameters: 64 (0 trainable)
+    ├─ model.1.act (SiLU)
+    │  └─ Parameters: 0 (0 trainable)
+  ├─ model.2 (C3k2)
+  │  └─ Parameters: 6,640 (0 trainable)
+    ├─ model.2.cv1 (Conv)
+    │  └─ Parameters: 1,088 (0 trainable)
+    ├─ model.2.cv2 (Conv)
+    │  └─ Parameters: 3,200 (0 trainable)
+    ├─ model.2.m (ModuleList)
+    │  └─ Parameters: 2,352 (0 trainable)
+  ├─ model.3 (Conv)
+  │  └─ Parameters: 36,992 (0 trainable)
+    ├─ model.3.conv (Conv2d)
+    │  └─ Parameters: 36,864 (0 trainable)
+    │  └─ Weight shape: (64, 64, 3, 3)
+    │  └─ 64 → 64 channels, kernel=(3, 3), stride=(2, 2)
+    ├─ model.3.bn (BatchNorm2d)
+    │  └─ Parameters: 128 (0 trainable)
+    ├─ model.3.act (SiLU)
+    │  └─ Parameters: 0 (0 trainable)
+  ├─ model.4 (C3k2)
+  │  └─ Parameters: 26,080 (0 trainable)
+    ├─ model.4.cv1 (Conv)
+    │  └─ Parameters: 4,224 (0 trainable)
+    ├─ model.4.cv2 (Conv)
+    │  └─ Parameters: 12,544 (0 trainable)
+    ├─ model.4.m (ModuleList)
+    │  └─ Parameters: 9,312 (0 trainable)
+  ├─ model.5 (Conv)
+  │  └─ Parameters: 147,712 (0 trainable)
+    ├─ model.5.conv (Conv2d)
+    │  └─ Parameters: 147,456 (0 trainable)
+    │  └─ Weight shape: (128, 128, 3, 3)
+    │  └─ 128 → 128 channels, kernel=(3, 3), stride=(2, 2)
+    ├─ model.5.bn (BatchNorm2d)
+    │  └─ Parameters: 256 (0 trainable)
+    ├─ model.5.act (SiLU)
+    │  └─ Parameters: 0 (0 trainable)
+  ├─ model.6 (C3k2)
+  │  └─ Parameters: 87,040 (0 trainable)
+    ├─ model.6.cv1 (Conv)
+    │  └─ Parameters: 16,640 (0 trainable)
+    ├─ model.6.cv2 (Conv)
+    │  └─ Parameters: 24,832 (0 trainable)
+    ├─ model.6.m (ModuleList)
+    │  └─ Parameters: 45,568 (0 trainable)
+  ├─ model.7 (Conv)
+  │  └─ Parameters: 295,424 (0 trainable)
+    ├─ model.7.conv (Conv2d)
+    │  └─ Parameters: 294,912 (0 trainable)
+    │  └─ Weight shape: (256, 128, 3, 3)
+    │  └─ 128 → 256 channels, kernel=(3, 3), stride=(2, 2)
+    ├─ model.7.bn (BatchNorm2d)
+    │  └─ Parameters: 512 (0 trainable)
+    ├─ model.7.act (SiLU)
+    │  └─ Parameters: 0 (0 trainable)
+  ├─ model.8 (C3k2)
+  │  └─ Parameters: 346,112 (0 trainable)
+    ├─ model.8.cv1 (Conv)
+    │  └─ Parameters: 66,048 (0 trainable)
+    ├─ model.8.cv2 (Conv)
+    │  └─ Parameters: 98,816 (0 trainable)
+    ├─ model.8.m (ModuleList)
+    │  └─ Parameters: 181,248 (0 trainable)
+  ├─ model.9 (SPPF)
+  │  └─ Parameters: 164,608 (0 trainable)
+    ├─ model.9.cv1 (Conv)
+    │  └─ Parameters: 33,024 (0 trainable)
+    ├─ model.9.cv2 (Conv)
+    │  └─ Parameters: 131,584 (0 trainable)
+    ├─ model.9.m (MaxPool2d)
+    │  └─ Parameters: 0 (0 trainable)
+  ├─ model.10 (C2PSA)
+  │  └─ Parameters: 249,728 (0 trainable)
+    ├─ model.10.cv1 (Conv)
+    │  └─ Parameters: 66,048 (0 trainable)
+    ├─ model.10.cv2 (Conv)
+    │  └─ Parameters: 66,048 (0 trainable)
+    ├─ model.10.m (Sequential)
+    │  └─ Parameters: 117,632 (0 trainable)
+  ├─ model.11 (Upsample)
+  │  └─ Parameters: 0 (0 trainable)
+  ├─ model.12 (Concat)
+  │  └─ Parameters: 0 (0 trainable)
+  ├─ model.13 (C3k2)
+  │  └─ Parameters: 111,296 (0 trainable)
+    ├─ model.13.cv1 (Conv)
+    │  └─ Parameters: 49,408 (0 trainable)
+    ├─ model.13.cv2 (Conv)
+    │  └─ Parameters: 24,832 (0 trainable)
+    ├─ model.13.m (ModuleList)
+    │  └─ Parameters: 37,056 (0 trainable)
+  ├─ model.14 (Upsample)
+  │  └─ Parameters: 0 (0 trainable)
+  ├─ model.15 (Concat)
+  │  └─ Parameters: 0 (0 trainable)
+  ├─ model.16 (C3k2)
+  │  └─ Parameters: 32,096 (0 trainable)
+    ├─ model.16.cv1 (Conv)
+    │  └─ Parameters: 16,512 (0 trainable)
+    ├─ model.16.cv2 (Conv)
+    │  └─ Parameters: 6,272 (0 trainable)
+    ├─ model.16.m (ModuleList)
+    │  └─ Parameters: 9,312 (0 trainable)
+  ├─ model.17 (Conv)
+  │  └─ Parameters: 36,992 (0 trainable)
+    ├─ model.17.conv (Conv2d)
+    │  └─ Parameters: 36,864 (0 trainable)
+    │  └─ Weight shape: (64, 64, 3, 3)
+    │  └─ 64 → 64 channels, kernel=(3, 3), stride=(2, 2)
+    ├─ model.17.bn (BatchNorm2d)
+    │  └─ Parameters: 128 (0 trainable)
+    ├─ model.17.act (SiLU)
+    │  └─ Parameters: 0 (0 trainable)
+  ├─ model.18 (Concat)
+  │  └─ Parameters: 0 (0 trainable)
+  ├─ model.19 (C3k2)
+  │  └─ Parameters: 86,720 (0 trainable)
+    ├─ model.19.cv1 (Conv)
+    │  └─ Parameters: 24,832 (0 trainable)
+    ├─ model.19.cv2 (Conv)
+    │  └─ Parameters: 24,832 (0 trainable)
+    ├─ model.19.m (ModuleList)
+    │  └─ Parameters: 37,056 (0 trainable)
+  ├─ model.20 (Conv)
+  │  └─ Parameters: 147,712 (0 trainable)
+    ├─ model.20.conv (Conv2d)
+    │  └─ Parameters: 147,456 (0 trainable)
+    │  └─ Weight shape: (128, 128, 3, 3)
+    │  └─ 128 → 128 channels, kernel=(3, 3), stride=(2, 2)
+    ├─ model.20.bn (BatchNorm2d)
+    │  └─ Parameters: 256 (0 trainable)
+    ├─ model.20.act (SiLU)
+    │  └─ Parameters: 0 (0 trainable)
+  ├─ model.21 (Concat)
+  │  └─ Parameters: 0 (0 trainable)
+  ├─ model.22 (C3k2)
+  │  └─ Parameters: 378,880 (0 trainable)
+    ├─ model.22.cv1 (Conv)
+    │  └─ Parameters: 98,816 (0 trainable)
+    ├─ model.22.cv2 (Conv)
+    │  └─ Parameters: 98,816 (0 trainable)
+    ├─ model.22.m (ModuleList)
+    │  └─ Parameters: 181,248 (0 trainable)
+  ├─ model.23 (Detect)
+  │  └─ Parameters: 464,912 (0 trainable)
+    ├─ model.23.cv2 (ModuleList)
+    │  └─ Parameters: 381,888 (0 trainable)
+    ├─ model.23.cv3 (ModuleList)
+    │  └─ Parameters: 83,008 (0 trainable)
+    ├─ model.23.dfl (DFL)
+    │  └─ Parameters: 16 (0 trainable)
+
+💾 Compressible Layers (suitable for SVD):
+======================================================================
+
+1. model.1.conv
+   Type: Conv2d
+   Shape: (32, 16, 3, 3)
+   Parameters: 4,608
+
+2. model.2.cv1.conv
+   Type: Conv2d
+   Shape: (32, 32, 1, 1)
+   Parameters: 1,024
+
+3. model.2.cv2.conv
+   Type: Conv2d
+   Shape: (64, 48, 1, 1)
+   Parameters: 3,072
+
+4. model.3.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+5. model.4.cv1.conv
+   Type: Conv2d
+   Shape: (64, 64, 1, 1)
+   Parameters: 4,096
+
+6. model.4.cv2.conv
+   Type: Conv2d
+   Shape: (128, 96, 1, 1)
+   Parameters: 12,288
+
+7. model.4.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (16, 32, 3, 3)
+   Parameters: 4,608
+
+8. model.4.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (32, 16, 3, 3)
+   Parameters: 4,608
+
+9. model.5.conv
+   Type: Conv2d
+   Shape: (128, 128, 3, 3)
+   Parameters: 147,456
+
+10. model.6.cv1.conv
+   Type: Conv2d
+   Shape: (128, 128, 1, 1)
+   Parameters: 16,384
+
+11. model.6.cv2.conv
+   Type: Conv2d
+   Shape: (128, 192, 1, 1)
+   Parameters: 24,576
+
+12. model.6.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (32, 64, 1, 1)
+   Parameters: 2,048
+
+13. model.6.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (32, 64, 1, 1)
+   Parameters: 2,048
+
+14. model.6.m.0.cv3.conv
+   Type: Conv2d
+   Shape: (64, 64, 1, 1)
+   Parameters: 4,096
+
+15. model.6.m.0.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (32, 32, 3, 3)
+   Parameters: 9,216
+
+16. model.6.m.0.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (32, 32, 3, 3)
+   Parameters: 9,216
+
+17. model.6.m.0.m.1.cv1.conv
+   Type: Conv2d
+   Shape: (32, 32, 3, 3)
+   Parameters: 9,216
+
+18. model.6.m.0.m.1.cv2.conv
+   Type: Conv2d
+   Shape: (32, 32, 3, 3)
+   Parameters: 9,216
+
+19. model.7.conv
+   Type: Conv2d
+   Shape: (256, 128, 3, 3)
+   Parameters: 294,912
+
+20. model.8.cv1.conv
+   Type: Conv2d
+   Shape: (256, 256, 1, 1)
+   Parameters: 65,536
+
+21. model.8.cv2.conv
+   Type: Conv2d
+   Shape: (256, 384, 1, 1)
+   Parameters: 98,304
+
+22. model.8.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (64, 128, 1, 1)
+   Parameters: 8,192
+
+23. model.8.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (64, 128, 1, 1)
+   Parameters: 8,192
+
+24. model.8.m.0.cv3.conv
+   Type: Conv2d
+   Shape: (128, 128, 1, 1)
+   Parameters: 16,384
+
+25. model.8.m.0.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+26. model.8.m.0.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+27. model.8.m.0.m.1.cv1.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+28. model.8.m.0.m.1.cv2.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+29. model.9.cv1.conv
+   Type: Conv2d
+   Shape: (128, 256, 1, 1)
+   Parameters: 32,768
+
+30. model.9.cv2.conv
+   Type: Conv2d
+   Shape: (256, 512, 1, 1)
+   Parameters: 131,072
+
+31. model.10.cv1.conv
+   Type: Conv2d
+   Shape: (256, 256, 1, 1)
+   Parameters: 65,536
+
+32. model.10.cv2.conv
+   Type: Conv2d
+   Shape: (256, 256, 1, 1)
+   Parameters: 65,536
+
+33. model.10.m.0.attn.qkv.conv
+   Type: Conv2d
+   Shape: (256, 128, 1, 1)
+   Parameters: 32,768
+
+34. model.10.m.0.attn.proj.conv
+   Type: Conv2d
+   Shape: (128, 128, 1, 1)
+   Parameters: 16,384
+
+35. model.10.m.0.attn.pe.conv
+   Type: Conv2d
+   Shape: (128, 1, 3, 3)
+   Parameters: 1,152
+
+36. model.10.m.0.ffn.0.conv
+   Type: Conv2d
+   Shape: (256, 128, 1, 1)
+   Parameters: 32,768
+
+37. model.10.m.0.ffn.1.conv
+   Type: Conv2d
+   Shape: (128, 256, 1, 1)
+   Parameters: 32,768
+
+38. model.13.cv1.conv
+   Type: Conv2d
+   Shape: (128, 384, 1, 1)
+   Parameters: 49,152
+
+39. model.13.cv2.conv
+   Type: Conv2d
+   Shape: (128, 192, 1, 1)
+   Parameters: 24,576
+
+40. model.13.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (32, 64, 3, 3)
+   Parameters: 18,432
+
+41. model.13.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (64, 32, 3, 3)
+   Parameters: 18,432
+
+42. model.16.cv1.conv
+   Type: Conv2d
+   Shape: (64, 256, 1, 1)
+   Parameters: 16,384
+
+43. model.16.cv2.conv
+   Type: Conv2d
+   Shape: (64, 96, 1, 1)
+   Parameters: 6,144
+
+44. model.16.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (16, 32, 3, 3)
+   Parameters: 4,608
+
+45. model.16.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (32, 16, 3, 3)
+   Parameters: 4,608
+
+46. model.17.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+47. model.19.cv1.conv
+   Type: Conv2d
+   Shape: (128, 192, 1, 1)
+   Parameters: 24,576
+
+48. model.19.cv2.conv
+   Type: Conv2d
+   Shape: (128, 192, 1, 1)
+   Parameters: 24,576
+
+49. model.19.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (32, 64, 3, 3)
+   Parameters: 18,432
+
+50. model.19.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (64, 32, 3, 3)
+   Parameters: 18,432
+
+51. model.20.conv
+   Type: Conv2d
+   Shape: (128, 128, 3, 3)
+   Parameters: 147,456
+
+52. model.22.cv1.conv
+   Type: Conv2d
+   Shape: (256, 384, 1, 1)
+   Parameters: 98,304
+
+53. model.22.cv2.conv
+   Type: Conv2d
+   Shape: (256, 384, 1, 1)
+   Parameters: 98,304
+
+54. model.22.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (64, 128, 1, 1)
+   Parameters: 8,192
+
+55. model.22.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (64, 128, 1, 1)
+   Parameters: 8,192
+
+56. model.22.m.0.cv3.conv
+   Type: Conv2d
+   Shape: (128, 128, 1, 1)
+   Parameters: 16,384
+
+57. model.22.m.0.m.0.cv1.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+58. model.22.m.0.m.0.cv2.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+59. model.22.m.0.m.1.cv1.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+60. model.22.m.0.m.1.cv2.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+61. model.23.cv2.0.0.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+62. model.23.cv2.0.1.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+63. model.23.cv2.0.2
+   Type: Conv2d
+   Shape: (64, 64, 1, 1)
+   Parameters: 4,160
+
+64. model.23.cv2.1.0.conv
+   Type: Conv2d
+   Shape: (64, 128, 3, 3)
+   Parameters: 73,728
+
+65. model.23.cv2.1.1.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+66. model.23.cv2.1.2
+   Type: Conv2d
+   Shape: (64, 64, 1, 1)
+   Parameters: 4,160
+
+67. model.23.cv2.2.0.conv
+   Type: Conv2d
+   Shape: (64, 256, 3, 3)
+   Parameters: 147,456
+
+68. model.23.cv2.2.1.conv
+   Type: Conv2d
+   Shape: (64, 64, 3, 3)
+   Parameters: 36,864
+
+69. model.23.cv2.2.2
+   Type: Conv2d
+   Shape: (64, 64, 1, 1)
+   Parameters: 4,160
+
+70. model.23.cv3.0.0.0.conv
+   Type: Conv2d
+   Shape: (64, 1, 3, 3)
+   Parameters: 576
+
+71. model.23.cv3.0.0.1.conv
+   Type: Conv2d
+   Shape: (80, 64, 1, 1)
+   Parameters: 5,120
+
+72. model.23.cv3.0.1.0.conv
+   Type: Conv2d
+   Shape: (80, 1, 3, 3)
+   Parameters: 720
+
+73. model.23.cv3.0.1.1.conv
+   Type: Conv2d
+   Shape: (80, 80, 1, 1)
+   Parameters: 6,400
+
+74. model.23.cv3.0.2
+   Type: Conv2d
+   Shape: (80, 80, 1, 1)
+   Parameters: 6,480
+
+75. model.23.cv3.1.0.0.conv
+   Type: Conv2d
+   Shape: (128, 1, 3, 3)
+   Parameters: 1,152
+
+76. model.23.cv3.1.0.1.conv
+   Type: Conv2d
+   Shape: (80, 128, 1, 1)
+   Parameters: 10,240
+
+77. model.23.cv3.1.1.0.conv
+   Type: Conv2d
+   Shape: (80, 1, 3, 3)
+   Parameters: 720
+
+78. model.23.cv3.1.1.1.conv
+   Type: Conv2d
+   Shape: (80, 80, 1, 1)
+   Parameters: 6,400
+
+79. model.23.cv3.1.2
+   Type: Conv2d
+   Shape: (80, 80, 1, 1)
+   Parameters: 6,480
+
+80. model.23.cv3.2.0.0.conv
+   Type: Conv2d
+   Shape: (256, 1, 3, 3)
+   Parameters: 2,304
+
+81. model.23.cv3.2.0.1.conv
+   Type: Conv2d
+   Shape: (80, 256, 1, 1)
+   Parameters: 20,480
+
+82. model.23.cv3.2.1.0.conv
+   Type: Conv2d
+   Shape: (80, 1, 3, 3)
+   Parameters: 720
+
+83. model.23.cv3.2.1.1.conv
+   Type: Conv2d
+   Shape: (80, 80, 1, 1)
+   Parameters: 6,400
+
+84. model.23.cv3.2.2
+   Type: Conv2d
+   Shape: (80, 80, 1, 1)
+   Parameters: 6,480
+
+📈 Compression Potential:
+   Compressible layers: 84
+   Compressible parameters: 2,605,664
+   Compression ratio: 99.3% of total
+
+======================================================================
+Analyzing Top 5 Largest Compressible Layers
+======================================================================
+
+======================================================================
+Weight Distribution Analysis
+======================================================================
+
+📊 Layer: model.7.conv
+   Type: Conv2d
+   Shape: (256, 128, 3, 3)
+   Parameters: 294,912
+   Singular values: 256
+   Max singular value: 0.7833
+   Min singular value: 0.0939
+   Condition number: 8.34e+00
+   Rank for 90% energy: 142/256 (compression: 44.5%)
+   Rank for 95% energy: 177/256 (compression: 30.9%)
+   Rank for 99% energy: 229/256 (compression: 10.5%)
+
+======================================================================
+Weight Distribution Analysis
+======================================================================
+
+📊 Layer: model.5.conv
+   Type: Conv2d
+   Shape: (128, 128, 3, 3)
+   Parameters: 147,456
+   Singular values: 128
+   Max singular value: 0.8913
+   Min singular value: 0.1934
+   Condition number: 4.61e+00
+   Rank for 90% energy: 87/128 (compression: 32.0%)
+   Rank for 95% energy: 103/128 (compression: 19.5%)
+   Rank for 99% energy: 121/128 (compression: 5.5%)
+
+======================================================================
+Weight Distribution Analysis
+======================================================================
+
+📊 Layer: model.20.conv
+   Type: Conv2d
+   Shape: (128, 128, 3, 3)
+   Parameters: 147,456
+   Singular values: 128
+   Max singular value: 0.4769
+   Min singular value: 0.0997
+   Condition number: 4.78e+00
+   Rank for 90% energy: 88/128 (compression: 31.2%)
+   Rank for 95% energy: 104/128 (compression: 18.8%)
+   Rank for 99% energy: 122/128 (compression: 4.7%)
+
+======================================================================
+Weight Distribution Analysis
+======================================================================
+
+📊 Layer: model.23.cv2.2.0.conv
+   Type: Conv2d
+   Shape: (64, 256, 3, 3)
+   Parameters: 147,456
+   Singular values: 64
+   Max singular value: 0.5003
+   Min singular value: 0.1505
+   Condition number: 3.32e+00
+   Rank for 90% energy: 50/64 (compression: 21.9%)
+   Rank for 95% energy: 56/64 (compression: 12.5%)
+   Rank for 99% energy: 63/64 (compression: 1.6%)
+
+======================================================================
+Weight Distribution Analysis
+======================================================================
+
+📊 Layer: model.9.cv2.conv
+   Type: Conv2d
+   Shape: (256, 512, 1, 1)
+   Parameters: 131,072
+   Singular values: 256
+   Max singular value: 0.7790
+   Min singular value: 0.0485
+   Condition number: 1.60e+01
+   Rank for 90% energy: 123/256 (compression: 52.0%)
+   Rank for 95% energy: 155/256 (compression: 39.5%)
+   Rank for 99% energy: 211/256 (compression: 17.6%)

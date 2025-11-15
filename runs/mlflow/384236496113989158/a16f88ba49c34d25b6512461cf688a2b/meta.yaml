@@ -1,0 +1,15 @@
+artifact_uri: /Users/ericmodesitt/Desktop/chess-vision/runs/mlflow/384236496113989158/a16f88ba49c34d25b6512461cf688a2b/artifacts
+end_time: 1763067670332
+entry_point_name: ''
+experiment_id: '384236496113989158'
+lifecycle_stage: active
+run_id: a16f88ba49c34d25b6512461cf688a2b
+run_name: chess_piece_detection2
+run_uuid: a16f88ba49c34d25b6512461cf688a2b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763067552070
+status: 3
+tags: []
+user_id: ericmodesitt
